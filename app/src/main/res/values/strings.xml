@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BR.ST MAG APP</string>
+    <string name="enter_student_name">Enter Student Name</string>
+    <string name="enter_student_email">Enter Student Email</string>
+    <string name="enter_student_phone">Enter Student Phone</string>
+    <string name="add">Add</string>
+    <string name="view">View</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="enter_student_id">Enter Student ID</string>
+    <string name="enter_new_name">Enter New Name</string>
+    <string name="enter_new_email">Enter New Email</string>
+    <string name="enter_new_phone">Enter New Phone</string>
+</resources>
